@@ -1,0 +1,222 @@
+rm -f /Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/../results/results_waves.xml
+"/Library/Developer/CommandLineTools/usr/bin/make" -f Makefile /Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/../results/results_waves.xml
+mkdir -p /Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/sim_build_waves
+/opt/homebrew/bin/iverilog -o /Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/sim_build_waves/sim.vvp -D COCOTB_SIM=1 -s tb_top -g2012 -g2012 -f /Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/sim_build_waves/cmds.f  /Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/../dut/spi_slave_regs.sv /Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/../dut/spi_slave_loopback.sv /Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/tb_top.sv
+rm -f /Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/../results/results_waves.xml
+MODULE=test_spi_vip TESTCASE= TOPLEVEL=tb_top TOPLEVEL_LANG=verilog \
+         /opt/homebrew/bin/vvp -M /Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/libs -m libcocotbvpi_icarus   /Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/sim_build_waves/sim.vvp +VCD=/Users/architjain/vlsi-portfolio/reusable-protocol-vip/results/spi_vip.vcd 
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:109  in set_program_name_in_venv        Using Python virtual environment interpreter at /Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:101  in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 13.0 (stable)
+     0.00ns INFO     cocotb                             Running tests with cocotb v1.9.2 from /Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb
+     0.00ns INFO     cocotb                             Seeding Python random module with 1787702980
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/test_spi_vip.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/__init__.py'>
+  h.update(open(os.path.join(VIP_DIR, f), "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/test_spi_vip.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/agent.py'>
+  h.update(open(os.path.join(VIP_DIR, f), "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/test_spi_vip.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/checker.py'>
+  h.update(open(os.path.join(VIP_DIR, f), "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/test_spi_vip.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/config.py'>
+  h.update(open(os.path.join(VIP_DIR, f), "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/test_spi_vip.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/coverage.py'>
+  h.update(open(os.path.join(VIP_DIR, f), "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/test_spi_vip.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/driver.py'>
+  h.update(open(os.path.join(VIP_DIR, f), "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/test_spi_vip.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/monitor.py'>
+  h.update(open(os.path.join(VIP_DIR, f), "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/test_spi_vip.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/scoreboard.py'>
+  h.update(open(os.path.join(VIP_DIR, f), "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/test_spi_vip.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/sequences.py'>
+  h.update(open(os.path.join(VIP_DIR, f), "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/test_spi_vip.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/transfer.py'>
+  h.update(open(os.path.join(VIP_DIR, f), "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+     0.00ns INFO     cocotb.regression                  Found test test_spi_vip.test_01_vip_selftest_modes
+     0.00ns INFO     cocotb.regression                  Found test test_spi_vip.test_02_dut1_register_rw
+     0.00ns INFO     cocotb.regression                  Found test test_spi_vip.test_03_dut1_word_sizes
+     0.00ns INFO     cocotb.regression                  Found test test_spi_vip.test_04_dut1_all_modes
+     0.00ns INFO     cocotb.regression                  Found test test_spi_vip.test_05_dut1_random_stress
+     0.00ns INFO     cocotb.regression                  Found test test_spi_vip.test_06_dut2_reuse
+     0.00ns INFO     cocotb.regression                  Found test test_spi_vip.test_07_passive_monitor
+     0.00ns INFO     cocotb.regression                  Found test test_spi_vip.test_08_violation_cs_glitch
+     0.00ns INFO     cocotb.regression                  Found test test_spi_vip.test_09_violation_sclk_idle
+     0.00ns INFO     cocotb.regression                  Found test test_spi_vip.test_10_violation_short_gap
+     0.00ns INFO     cocotb.regression                  running test_01_vip_selftest_modes (1/10)
+                                                          All four CPOL/CPHA modes drive the edges the spec requires.
+                                                          
+                                                          Checked by the VIP's own protocol checker against the VIP's own master -
+                                                          no DUT involved, so this tests the VIP rather than anything else.
+   400.00ns INFO     cocotb.tb_top                      selftest_m0 started as master: mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+  4500.00ns INFO     cocotb.tb_top                      [test_01] mode 0 CPOL=0 CPHA=0 sample_on_rising=True -> 0 violation(s)
+  4500.00ns INFO     cocotb.tb_top                      selftest_m1 started as master: mode 1 (CPOL=0 CPHA=1), 16-bit, MSB-first, SCLK 100 ns
+  8600.00ns INFO     cocotb.tb_top                      [test_01] mode 1 CPOL=0 CPHA=1 sample_on_rising=False -> 0 violation(s)
+  8600.00ns INFO     cocotb.tb_top                      selftest_m2 started as master: mode 2 (CPOL=1 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+ 12700.00ns INFO     cocotb.tb_top                      [test_01] mode 2 CPOL=1 CPHA=0 sample_on_rising=False -> 0 violation(s)
+ 12700.00ns INFO     cocotb.tb_top                      selftest_m3 started as master: mode 3 (CPOL=1 CPHA=1), 16-bit, MSB-first, SCLK 100 ns
+ 16800.00ns INFO     cocotb.tb_top                      [test_01] mode 3 CPOL=1 CPHA=1 sample_on_rising=True -> 0 violation(s)
+ 16800.00ns INFO     cocotb.regression                  test_01_vip_selftest_modes passed
+ 16800.00ns INFO     cocotb.regression                  running test_02_dut1_register_rw (2/10)
+                                                          VIP master against DUT #1: write and read back every register.
+ 17200.00ns INFO     cocotb.tb_top                      d1_rw started as master: mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+ 75200.00ns INFO     cocotb.tb_top                      [test_02] 8 registers written and read back
+                                                        d1_rw [master] mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+                                                           monitor  : 16 transfer(s), 32 word(s)
+                                                           d1_rw.sb: 16 transfer(s), 32 word comparison(s), 0 error(s)
+                                                           d1_rw.chk: 1056 checks, 0 violation(s) 
+ 75200.00ns INFO     cocotb.regression                  test_02_dut1_register_rw passed
+ 75200.00ns INFO     cocotb.regression                  running test_03_dut1_word_sizes (3/10)
+                                                          The same VIP at a different word size - configuration change only.
+ 75600.00ns INFO     cocotb.tb_top                      d1_w16 started as master: mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+ 82800.00ns INFO     cocotb.tb_top                      [test_03] 16-bit words: read back 0x5a
+ 83200.00ns INFO     cocotb.tb_top                      d1_w32 started as master: mode 0 (CPOL=0 CPHA=0), 32-bit, MSB-first, SCLK 100 ns
+ 96800.00ns INFO     cocotb.tb_top                      [test_03] 32-bit words: read back 0x5a
+ 97200.00ns INFO     cocotb.regression                  test_03_dut1_word_sizes passed
+ 97200.00ns INFO     cocotb.regression                  running test_04_dut1_all_modes (4/10)
+                                                          All four SPI modes against DUT #1, same VIP, config only.
+ 97600.00ns INFO     cocotb.tb_top                      d1_m0 started as master: mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+116800.00ns INFO     cocotb.tb_top                      [test_04] mode 0: read back 0xc3 (ok), 0 protocol violation(s), 0 scoreboard error(s)
+117200.00ns INFO     cocotb.tb_top                      d1_m1 started as master: mode 1 (CPOL=0 CPHA=1), 16-bit, MSB-first, SCLK 100 ns
+136400.00ns INFO     cocotb.tb_top                      [test_04] mode 1: read back 0xc3 (ok), 0 protocol violation(s), 0 scoreboard error(s)
+136800.00ns INFO     cocotb.tb_top                      d1_m2 started as master: mode 2 (CPOL=1 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+156000.00ns INFO     cocotb.tb_top                      [test_04] mode 2: read back 0xc3 (ok), 0 protocol violation(s), 0 scoreboard error(s)
+156400.00ns INFO     cocotb.tb_top                      d1_m3 started as master: mode 3 (CPOL=1 CPHA=1), 16-bit, MSB-first, SCLK 100 ns
+175600.00ns INFO     cocotb.tb_top                      [test_04] mode 3: read back 0xc3 (ok), 0 protocol violation(s), 0 scoreboard error(s)
+176000.00ns INFO     cocotb.regression                  test_04_dut1_all_modes passed
+176000.00ns INFO     cocotb.regression                  running test_05_dut1_random_stress (5/10)
+                                                          Randomised traffic, checked by the user-supplied model.
+176400.00ns INFO     cocotb.tb_top                      d1_rand started as master: mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+241600.00ns INFO     cocotb.tb_top                      [test_05]
+                                                        d1_rand [master] mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+                                                           monitor  : 14 transfer(s), 37 word(s)
+                                                           d1_rand.sb: 14 transfer(s), 37 word comparison(s), 0 error(s)
+                                                           d1_rand.chk: 1212 checks, 0 violation(s) 
+241600.01ns INFO     cocotb.regression                  test_05_dut1_random_stress passed
+241600.01ns INFO     cocotb.regression                  running test_06_dut2_reuse (6/10)
+                                                          THE reuse test: the same VIP, unmodified, against a completely different DUT.
+                                                          
+                                                          DUT #2 has a different word size, no register file, no command encoding, and
+                                                          one configuration is LSB-first in mode 3. If anything about DUT #1 had leaked
+                                                          into the VIP, this is where it would show.
+242000.01ns INFO     cocotb.tb_top                      d2_d2 started as master: mode 0 (CPOL=0 CPHA=0), 8-bit, MSB-first, SCLK 100 ns
+243200.01ns INFO     cocotb.tb_top                        sequence burst starting on d2_d2
+248000.01ns INFO     cocotb.tb_top                      [test_06] d2: mode 0, MSB-first, miso=['0x0', '0xa5', '0x3c', '0xff', '0x0']
+248400.01ns INFO     cocotb.tb_top                      d2_d2lsb started as master: mode 3 (CPOL=1 CPHA=1), 8-bit, LSB-first, SCLK 100 ns
+249600.01ns INFO     cocotb.tb_top                        sequence burst starting on d2_d2lsb
+254400.01ns INFO     cocotb.tb_top                      [test_06] d2lsb: mode 3, LSB-first, miso=['0x0', '0xa5', '0x3c', '0xff', '0x0']
+254800.01ns INFO     cocotb.tb_top                      [test_06] VIP fingerprint unchanged: 89b3d2dd0da5e876...
+254800.01ns INFO     cocotb.regression                  test_06_dut2_reuse passed
+254800.01ns INFO     cocotb.regression                  running test_07_passive_monitor (7/10)
+                                                          A second VIP instance in PASSIVE role observes traffic it does not drive.
+255200.01ns INFO     cocotb.tb_top                      active started as master: mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+255200.01ns INFO     cocotb.tb_top                      passive started as passive: mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+263000.01ns INFO     cocotb.tb_top                      [test_07] active  saw ['0xa077', '0x0', '0x2000', '0x0'] / ['0x0', '0xa577', '0x0', '0x77']
+263000.01ns INFO     cocotb.tb_top                      [test_07] passive saw ['0xa077', '0x0', '0x2000', '0x0'] / ['0x0', '0xa577', '0x0', '0x77']
+263000.01ns INFO     cocotb.regression                  test_07_passive_monitor passed
+263000.01ns INFO     cocotb.regression                  running test_08_violation_cs_glitch (8/10)
+                                                          CS pulsed inactive mid-word must be flagged.
+263400.01ns INFO     cocotb.tb_top                      viol_cs started as master: mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+264500.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [264500.0 ns] CS_HOLD: 0.0 ns of CS hold, 100 ns required
+264500.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [264500.0 ns] CS_GLITCH: 16 SCLK edges in this CS period is not a whole number of 16-bit words (32 edges each)
+264500.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [264500.0 ns] PARTIAL_WORD: CS went inactive with 8 bits of a 16-bit word received
+264525.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [264525.0 ns] CS_GAP: 25.0 ns between transfers, 200 ns required
+264575.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [264575.0 ns] CS_SETUP: 50.0 ns of CS setup, 100 ns required
+265425.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [265425.0 ns] CS_GLITCH: 16 SCLK edges in this CS period is not a whole number of 16-bit words (32 edges each)
+265425.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [265425.0 ns] PARTIAL_WORD: CS went inactive with 8 bits of a 16-bit word received
+266425.01ns INFO     cocotb.tb_top                      [test_08] 7 violation(s), rules=['CS_GAP', 'CS_GLITCH', 'CS_HOLD', 'CS_SETUP', 'PARTIAL_WORD']
+266425.01ns INFO     cocotb.tb_top                      [test_08]   [264500.0 ns] CS_HOLD: 0.0 ns of CS hold, 100 ns required
+266425.01ns INFO     cocotb.tb_top                      [test_08]   [264500.0 ns] CS_GLITCH: 16 SCLK edges in this CS period is not a whole number of 16-bit words (32 edges each)
+266425.01ns INFO     cocotb.tb_top                      [test_08]   [264500.0 ns] PARTIAL_WORD: CS went inactive with 8 bits of a 16-bit word received
+266425.01ns INFO     cocotb.tb_top                      [test_08]   [264525.0 ns] CS_GAP: 25.0 ns between transfers, 200 ns required
+266425.01ns INFO     cocotb.regression                  test_08_violation_cs_glitch passed
+266425.01ns INFO     cocotb.regression                  running test_09_violation_sclk_idle (9/10)
+                                                          SCLK moving while CS is inactive must be flagged.
+266825.01ns INFO     cocotb.tb_top                      viol_sclk started as master: mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+267075.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [267075.0 ns] SCLK_IDLE: SCLK left its idle level (CPOL=0) and went to 1 with CS inactive
+267175.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [267175.0 ns] SCLK_IDLE: SCLK left its idle level (CPOL=0) and went to 1 with CS inactive
+267275.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [267275.0 ns] SCLK_IDLE: SCLK left its idle level (CPOL=0) and went to 1 with CS inactive
+268025.01ns INFO     cocotb.tb_top                      [test_09] SCLK_IDLE violations = 3
+268025.01ns INFO     cocotb.tb_top                      [test_09]   [267075.0 ns] SCLK_IDLE: SCLK left its idle level (CPOL=0) and went to 1 with CS inactive
+268025.01ns INFO     cocotb.tb_top                      [test_09]   [267175.0 ns] SCLK_IDLE: SCLK left its idle level (CPOL=0) and went to 1 with CS inactive
+268025.01ns INFO     cocotb.tb_top                      [test_09]   [267275.0 ns] SCLK_IDLE: SCLK left its idle level (CPOL=0) and went to 1 with CS inactive
+268025.01ns INFO     cocotb.regression                  test_09_violation_sclk_idle passed
+268025.01ns INFO     cocotb.regression                  running test_10_violation_short_gap (10/10)
+                                                          Back-to-back transfers with no CS-inactive gap must be flagged.
+268425.01ns INFO     cocotb.tb_top                      viol_gap started as master: mode 0 (CPOL=0 CPHA=0), 16-bit, MSB-first, SCLK 100 ns
+270426.01ns ERROR    cocotb.tb_top                      SPI PROTOCOL VIOLATION [270426.0 ns] CS_GAP: 1.0 ns between transfers, 200 ns required
+273226.01ns INFO     cocotb.tb_top                      [test_10] CS_GAP violations = 1
+273226.01ns INFO     cocotb.tb_top                      [test_10]   [270426.0 ns] CS_GAP: 1.0 ns between transfers, 200 ns required
+273226.01ns INFO     cocotb.tb_top                      
+                                                        top : <cocotb_coverage.coverage.CoverItem object at 0x107618e50>, coverage=33, size=33 
+                                                           top.spi_vip : <cocotb_coverage.coverage.CoverItem object at 0x107618e20>, coverage=33, size=33 
+                                                              top.spi_vip.bit_order : <cocotb_coverage.coverage.CoverPoint object at 0x107618ee0>, coverage=2, size=2 
+                                                                 BIN msb : 62
+                                                                 BIN lsb : 2
+                                                              top.spi_vip.burst_len : <cocotb_coverage.coverage.CoverPoint object at 0x107618f10>, coverage=3, size=3 
+                                                                 BIN single : 13
+                                                                 BIN 2-4 : 45
+                                                                 BIN 5+ : 6
+                                                              top.spi_vip.mode : <cocotb_coverage.coverage.CoverPoint object at 0x107618df0>, coverage=4, size=4 
+                                                                 BIN mode0 : 47
+                                                                 BIN mode1 : 5
+                                                                 BIN mode2 : 5
+                                                                 BIN mode3 : 7
+                                                              top.spi_vip.mode_x_burst : <cocotb_coverage.coverage.CoverCross object at 0x107618dc0>, coverage=12, size=12 
+                                                                 BIN ('mode0', 'single') : 9
+                                                                 BIN ('mode0', '2-4') : 36
+                                                                 BIN ('mode0', '5+') : 2
+                                                                 BIN ('mode1', 'single') : 1
+                                                                 BIN ('mode1', '2-4') : 3
+                                                                 BIN ('mode1', '5+') : 1
+                                                                 BIN ('mode2', 'single') : 1
+                                                                 BIN ('mode2', '2-4') : 3
+                                                                 BIN ('mode2', '5+') : 1
+                                                                 BIN ('mode3', 'single') : 2
+                                                                 BIN ('mode3', '2-4') : 3
+                                                                 BIN ('mode3', '5+') : 2
+                                                              top.spi_vip.mode_x_width : <cocotb_coverage.coverage.CoverCross object at 0x107618fa0>, coverage=7, size=7 
+                                                                 BIN ('mode0', 8) : 2
+                                                                 BIN ('mode0', 16) : 43
+                                                                 BIN ('mode0', 32) : 2
+                                                                 BIN ('mode1', 16) : 5
+                                                                 BIN ('mode2', 16) : 5
+                                                                 BIN ('mode3', 8) : 2
+                                                                 BIN ('mode3', 16) : 5
+                                                              top.spi_vip.role : <cocotb_coverage.coverage.CoverPoint object at 0x107618f40>, coverage=2, size=2 
+                                                                 BIN master : 63
+                                                                 BIN passive : 1
+                                                              top.spi_vip.word_bits : <cocotb_coverage.coverage.CoverPoint object at 0x107618eb0>, coverage=3, size=3 
+                                                                 BIN 8 : 4
+                                                                 BIN 16 : 58
+                                                                 BIN 32 : 2
+/Users/architjain/vlsi-portfolio/reusable-protocol-vip/vip/coverage.py:56: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/architjain/vlsi-portfolio/reusable-protocol-vip/tb_cocotb/../results/coverage_waves.txt' mode='w' encoding='UTF-8'>
+  open(path_txt, "w").write(text + "\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+273226.01ns INFO     cocotb.tb_top                      COVERAGE_TOTAL 33/33 bins = 100.0%
+273226.01ns INFO     cocotb.regression                  test_10_violation_short_gap passed
+273226.01ns INFO     cocotb.regression                  **************************************************************************************************
+                                                        ** TEST                                      STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************************
+                                                        ** test_spi_vip.test_01_vip_selftest_modes    PASS       16800.00           0.03     582648.23  **
+                                                        ** test_spi_vip.test_02_dut1_register_rw      PASS       58400.00           0.10     600909.06  **
+                                                        ** test_spi_vip.test_03_dut1_word_sizes       PASS       22000.00           0.04     506188.89  **
+                                                        ** test_spi_vip.test_04_dut1_all_modes        PASS       78800.00           0.13     587817.84  **
+                                                        ** test_spi_vip.test_05_dut1_random_stress    PASS       65600.00           0.11     586091.14  **
+                                                        ** test_spi_vip.test_06_dut2_reuse            PASS       13200.00           0.02     667915.08  **
+                                                        ** test_spi_vip.test_07_passive_monitor       PASS        8200.00           0.02     433055.87  **
+                                                        ** test_spi_vip.test_08_violation_cs_glitch   PASS        3425.00           0.00     866226.21  **
+                                                        ** test_spi_vip.test_09_violation_sclk_idle   PASS        1600.00           0.00    1488332.36  **
+                                                        ** test_spi_vip.test_10_violation_short_gap   PASS        5201.00           0.01     608529.88  **
+                                                        **************************************************************************************************
+                                                        ** TESTS=10 PASS=10 FAIL=0 SKIP=0                       273226.01           0.51     535081.41  **
+                                                        **************************************************************************************************
+                                                        
+VCD info: dumpfile /Users/architjain/vlsi-portfolio/reusable-protocol-vip/results/spi_vip.vcd opened for output.

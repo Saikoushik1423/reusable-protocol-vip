@@ -1,0 +1,15 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1787702980" />
+    <testcase name="test_01_vip_selftest_modes" classname="test_spi_vip" file="/Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/decorators.py" lineno="112" time="0.028833866119384766" sim_time_ns="16800.001" ratio_time="582648.2279705635" />
+    <testcase name="test_02_dut1_register_rw" classname="test_spi_vip" file="/Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/decorators.py" lineno="138" time="0.09718608856201172" sim_time_ns="58400.00099999999" ratio_time="600909.0587356706" />
+    <testcase name="test_03_dut1_word_sizes" classname="test_spi_vip" file="/Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/decorators.py" lineno="160" time="0.04346203804016113" sim_time_ns="22000.001000000004" ratio_time="506188.8947699803" />
+    <testcase name="test_04_dut1_all_modes" classname="test_spi_vip" file="/Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/decorators.py" lineno="179" time="0.13405513763427734" sim_time_ns="78800.00099999999" ratio_time="587817.8366798465" />
+    <testcase name="test_05_dut1_random_stress" classname="test_spi_vip" file="/Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/decorators.py" lineno="208" time="0.11192798614501953" sim_time_ns="65600.00100000002" ratio_time="586091.1400210968" />
+    <testcase name="test_06_dut2_reuse" classname="test_spi_vip" file="/Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/decorators.py" lineno="231" time="0.01976299285888672" sim_time_ns="13200.00099999999" ratio_time="667915.0822070158" />
+    <testcase name="test_07_passive_monitor" classname="test_spi_vip" file="/Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/decorators.py" lineno="268" time="0.018935203552246094" sim_time_ns="8200.00099999999" ratio_time="433055.867467942" />
+    <testcase name="test_08_violation_cs_glitch" classname="test_spi_vip" file="/Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/decorators.py" lineno="305" time="0.0039539337158203125" sim_time_ns="3425.0009999999893" ratio_time="866226.2056382028" />
+    <testcase name="test_09_violation_sclk_idle" classname="test_spi_vip" file="/Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/decorators.py" lineno="324" time="0.0010750293731689453" sim_time_ns="1600.0010000000475" ratio_time="1488332.3562440006" />
+    <testcase name="test_10_violation_short_gap" classname="test_spi_vip" file="/Users/architjain/vlsi-portfolio/reusable-protocol-vip/.venv/lib/python3.9/site-packages/cocotb/decorators.py" lineno="341" time="0.008546829223632812" sim_time_ns="5201.000999999989" ratio_time="608529.8844650735" />
+  </testsuite>
+</testsuites>

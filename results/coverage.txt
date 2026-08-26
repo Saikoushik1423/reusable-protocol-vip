@@ -1,0 +1,42 @@
+top : <cocotb_coverage.coverage.CoverItem object at 0x1073d9310>, coverage=33, size=33 
+   top.spi_vip : <cocotb_coverage.coverage.CoverItem object at 0x1073d9220>, coverage=33, size=33 
+      top.spi_vip.bit_order : <cocotb_coverage.coverage.CoverPoint object at 0x1073d92e0>, coverage=2, size=2 
+         BIN msb : 62
+         BIN lsb : 2
+      top.spi_vip.burst_len : <cocotb_coverage.coverage.CoverPoint object at 0x1073d92b0>, coverage=3, size=3 
+         BIN single : 13
+         BIN 2-4 : 45
+         BIN 5+ : 6
+      top.spi_vip.mode : <cocotb_coverage.coverage.CoverPoint object at 0x1073d9340>, coverage=4, size=4 
+         BIN mode0 : 47
+         BIN mode1 : 5
+         BIN mode2 : 5
+         BIN mode3 : 7
+      top.spi_vip.mode_x_burst : <cocotb_coverage.coverage.CoverCross object at 0x1073d97f0>, coverage=12, size=12 
+         BIN ('mode0', 'single') : 9
+         BIN ('mode0', '2-4') : 36
+         BIN ('mode0', '5+') : 2
+         BIN ('mode1', 'single') : 1
+         BIN ('mode1', '2-4') : 3
+         BIN ('mode1', '5+') : 1
+         BIN ('mode2', 'single') : 1
+         BIN ('mode2', '2-4') : 3
+         BIN ('mode2', '5+') : 1
+         BIN ('mode3', 'single') : 2
+         BIN ('mode3', '2-4') : 3
+         BIN ('mode3', '5+') : 2
+      top.spi_vip.mode_x_width : <cocotb_coverage.coverage.CoverCross object at 0x1073d90d0>, coverage=7, size=7 
+         BIN ('mode0', 8) : 2
+         BIN ('mode0', 16) : 43
+         BIN ('mode0', 32) : 2
+         BIN ('mode1', 16) : 5
+         BIN ('mode2', 16) : 5
+         BIN ('mode3', 8) : 2
+         BIN ('mode3', 16) : 5
+      top.spi_vip.role : <cocotb_coverage.coverage.CoverPoint object at 0x1073d91f0>, coverage=2, size=2 
+         BIN master : 63
+         BIN passive : 1
+      top.spi_vip.word_bits : <cocotb_coverage.coverage.CoverPoint object at 0x1073d9250>, coverage=3, size=3 
+         BIN 8 : 4
+         BIN 16 : 58
+         BIN 32 : 2

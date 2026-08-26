@@ -1,0 +1,9 @@
+--- Icarus elaboration ---
+--- Verilator lint -Wall ---
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+- Verilator: Built from 0.036 MB sources in 2 modules, into 0.028 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.021 s (elab=0.005, cvt=0.008, bld=0.000); cpu 0.012 s on 1 threads; allocated 10.031 MB
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+- Verilator: Built from 0.035 MB sources in 2 modules, into 0.025 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.006 s (elab=0.001, cvt=0.002, bld=0.000); cpu 0.006 s on 1 threads; allocated 9.922 MB
+LINT: 0 Icarus errors, 0 Verilator warnings

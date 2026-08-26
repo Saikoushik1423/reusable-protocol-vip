@@ -1,0 +1,51 @@
+<top abs_name="top" size="33" coverage="33" cover_percentage="100.0">
+  <spi_vip size="33" coverage="33" cover_percentage="100.0" abs_name="top.spi_vip">
+    <mode size="4" coverage="4" cover_percentage="100.0" abs_name="top.spi_vip.mode" weight="1" at_least="1">
+      <bin0 bin="mode0" hits="47" abs_name="top.spi_vip.mode.bin0" />
+      <bin1 bin="mode1" hits="5" abs_name="top.spi_vip.mode.bin1" />
+      <bin2 bin="mode2" hits="5" abs_name="top.spi_vip.mode.bin2" />
+      <bin3 bin="mode3" hits="7" abs_name="top.spi_vip.mode.bin3" />
+    </mode>
+    <word_bits size="3" coverage="3" cover_percentage="100.0" abs_name="top.spi_vip.word_bits" weight="1" at_least="1">
+      <bin0 bin="8" hits="4" abs_name="top.spi_vip.word_bits.bin0" />
+      <bin1 bin="16" hits="58" abs_name="top.spi_vip.word_bits.bin1" />
+      <bin2 bin="32" hits="2" abs_name="top.spi_vip.word_bits.bin2" />
+    </word_bits>
+    <bit_order size="2" coverage="2" cover_percentage="100.0" abs_name="top.spi_vip.bit_order" weight="1" at_least="1">
+      <bin0 bin="msb" hits="62" abs_name="top.spi_vip.bit_order.bin0" />
+      <bin1 bin="lsb" hits="2" abs_name="top.spi_vip.bit_order.bin1" />
+    </bit_order>
+    <burst_len size="3" coverage="3" cover_percentage="100.0" abs_name="top.spi_vip.burst_len" weight="1" at_least="1">
+      <bin0 bin="single" hits="13" abs_name="top.spi_vip.burst_len.bin0" />
+      <bin1 bin="2-4" hits="45" abs_name="top.spi_vip.burst_len.bin1" />
+      <bin2 bin="5+" hits="6" abs_name="top.spi_vip.burst_len.bin2" />
+    </burst_len>
+    <role size="2" coverage="2" cover_percentage="100.0" abs_name="top.spi_vip.role" weight="1" at_least="1">
+      <bin0 bin="master" hits="63" abs_name="top.spi_vip.role.bin0" />
+      <bin1 bin="passive" hits="1" abs_name="top.spi_vip.role.bin1" />
+    </role>
+    <mode_x_width size="7" coverage="7" cover_percentage="100.0" abs_name="top.spi_vip.mode_x_width" weight="1" at_least="1">
+      <bin0 bin="('mode0', 8)" hits="2" abs_name="top.spi_vip.mode_x_width.bin0" />
+      <bin1 bin="('mode0', 16)" hits="43" abs_name="top.spi_vip.mode_x_width.bin1" />
+      <bin2 bin="('mode0', 32)" hits="2" abs_name="top.spi_vip.mode_x_width.bin2" />
+      <bin3 bin="('mode1', 16)" hits="5" abs_name="top.spi_vip.mode_x_width.bin3" />
+      <bin4 bin="('mode2', 16)" hits="5" abs_name="top.spi_vip.mode_x_width.bin4" />
+      <bin5 bin="('mode3', 8)" hits="2" abs_name="top.spi_vip.mode_x_width.bin5" />
+      <bin6 bin="('mode3', 16)" hits="5" abs_name="top.spi_vip.mode_x_width.bin6" />
+    </mode_x_width>
+    <mode_x_burst size="12" coverage="12" cover_percentage="100.0" abs_name="top.spi_vip.mode_x_burst" weight="1" at_least="1">
+      <bin0 bin="('mode0', 'single')" hits="9" abs_name="top.spi_vip.mode_x_burst.bin0" />
+      <bin1 bin="('mode0', '2-4')" hits="36" abs_name="top.spi_vip.mode_x_burst.bin1" />
+      <bin2 bin="('mode0', '5+')" hits="2" abs_name="top.spi_vip.mode_x_burst.bin2" />
+      <bin3 bin="('mode1', 'single')" hits="1" abs_name="top.spi_vip.mode_x_burst.bin3" />
+      <bin4 bin="('mode1', '2-4')" hits="3" abs_name="top.spi_vip.mode_x_burst.bin4" />
+      <bin5 bin="('mode1', '5+')" hits="1" abs_name="top.spi_vip.mode_x_burst.bin5" />
+      <bin6 bin="('mode2', 'single')" hits="1" abs_name="top.spi_vip.mode_x_burst.bin6" />
+      <bin7 bin="('mode2', '2-4')" hits="3" abs_name="top.spi_vip.mode_x_burst.bin7" />
+      <bin8 bin="('mode2', '5+')" hits="1" abs_name="top.spi_vip.mode_x_burst.bin8" />
+      <bin9 bin="('mode3', 'single')" hits="2" abs_name="top.spi_vip.mode_x_burst.bin9" />
+      <bin10 bin="('mode3', '2-4')" hits="3" abs_name="top.spi_vip.mode_x_burst.bin10" />
+      <bin11 bin="('mode3', '5+')" hits="2" abs_name="top.spi_vip.mode_x_burst.bin11" />
+    </mode_x_burst>
+  </spi_vip>
+</top>

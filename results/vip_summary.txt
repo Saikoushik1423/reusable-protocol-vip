@@ -1,0 +1,24 @@
+SPI VIP - what ran against what
+========================================================================
+
+VIP source fingerprint (sha256, all of vip/*.py):
+  89b3d2dd0da5e876f8b5f3c608b7c39d058ec7e0052cb9bcffd1501c50e3af03
+unchanged for the whole run, so every configuration below was
+driven by the same VIP source.
+
+scenario                  configuration              transfers   checks
+------------------------------------------------------------------------
+dut1 register R/W         16-bit mode 0                     16        0
+dut1 16-bit               mode 0                             2        0
+dut1 32-bit               mode 0                             2        0
+dut1 all modes            mode 0                             4       11
+dut1 all modes            mode 1                             4       11
+dut1 all modes            mode 2                             4       11
+dut1 all modes            mode 3                             4       11
+dut1 random stress        16-bit mode 0                     14       37
+dut2 loopback (REUSE)     8-bit mode 0 MSB                   2        6
+dut2 loopback (REUSE)     8-bit mode 3 LSB                   2        6
+passive monitor           16-bit mode 0                      1        0
+VIOLATION cs glitch       must fail                          0        7
+VIOLATION sclk while idle must fail                          0        3
+VIOLATION short gap       must fail                          0        1
